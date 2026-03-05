@@ -1,0 +1,14 @@
+{
+    "table_name": "transactions_curated",
+    "location": "data/curated_partitioned",
+    "columns": {
+        "customer_id": "int64",
+        "transaction_amount": "int64",
+        "transaction_date": "datetime64[us]",
+        "region": "str",
+        "high_value_flag": "int64",
+        "transaction_month": "int32"
+    },
+    "partition_column": "region",
+    "last_updated": "2026-03-05 22:07:29.478687"
+}
